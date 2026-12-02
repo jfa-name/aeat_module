@@ -100,8 +100,12 @@
    "write": 1
   },
   {
+   "create": 1,
+   "print": 1,
    "read": 1,
-   "role": "Accounts Manager"
+   "report": 1,
+   "role": "Accounts Manager",
+   "write": 1
   }
  ],
  "sort_field": "modified",

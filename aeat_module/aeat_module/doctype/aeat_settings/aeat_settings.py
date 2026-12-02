@@ -15,6 +15,7 @@ class AEATSettings(Document):
 
     def on_update(self):
         secure_attached_file(self.signer_private_key_file)
+        secure_attached_file(self.compliance_declaration_file)
 
     @staticmethod
     def get_active():

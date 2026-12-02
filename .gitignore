@@ -5,3 +5,7 @@
 tags
 aeat_module/docs/current
 node_modules/
+
+# Documentos identificativos de cada instalación (declaración responsable
+# firmada, etc.) — NUNCA deben ir al repo público, ver COMPLIANCE.md
+docs/legal/

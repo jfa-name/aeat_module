@@ -24,7 +24,18 @@
     { "fieldname": "signer_private_key_file", "label": "Clave Privada (Attach, privado)", "fieldtype": "Attach", "hidden": 0 },
     { "fieldname": "site_config_key_name", "label": "Nombre clave en site_config (ruta o contenido)", "fieldtype": "Data" },
     { "fieldname": "signer_certificate_path", "label": "Ruta Certificado Público (PEM)", "fieldtype": "Data" },
-    { "fieldname": "signer_algorithm", "label": "Algoritmo de Firma", "fieldtype": "Select", "options": "RSA-PKCS1v15\nRSA-PSS\nECDSA", "default": "RSA-PKCS1v15" }
+    { "fieldname": "signer_algorithm", "label": "Algoritmo de Firma", "fieldtype": "Select", "options": "RSA-PKCS1v15\nRSA-PSS\nECDSA", "default": "RSA-PKCS1v15" },
+
+    { "fieldname": "section_compliance", "label": "Declaración Responsable (RD 1007/2023)", "fieldtype": "Section Break" },
+    { "fieldname": "compliance_help", "fieldtype": "HTML",
+      "options": "<p>El RD 1007/2023 y la Orden HAC/1177/2024 exigen que el <b>productor/instalador</b> del sistema de facturación emita una <i>declaración responsable</i> de cumplimiento para la versión concreta en producción, accesible desde el propio software. Esta sección solo guarda la <b>referencia</b> a esa declaración (versión, fecha, fichero firmado) — <b>cada empresa/instalación es responsable de redactar y firmar la suya</b>. Ver <code>COMPLIANCE.md</code> en el repositorio del módulo para más contexto.</p>" },
+    { "fieldname": "compliance_software_name", "label": "Nombre del software", "fieldtype": "Data", "default": "aeat_module" },
+    { "fieldname": "compliance_software_version", "label": "Versión declarada", "fieldtype": "Data", "description": "Versión exacta de aeat_module cubierta por la declaración (p.ej. 0.0.2)" },
+    { "fieldname": "compliance_column_break", "fieldtype": "Column Break" },
+    { "fieldname": "compliance_declaration_date", "label": "Fecha de la declaración", "fieldtype": "Date" },
+    { "fieldname": "compliance_producer_name", "label": "Productor/firmante", "fieldtype": "Data" },
+    { "fieldname": "compliance_declaration_file", "label": "Declaración firmada (Attach, privado)", "fieldtype": "Attach" },
+    { "fieldname": "compliance_notes", "label": "Notas (alcance, versión de Frappe/ERPNext, etc.)", "fieldtype": "Small Text" }
   ],
   "permissions": [
     { "role": "System Manager", "read": 1, "write": 1, "create": 1 }
